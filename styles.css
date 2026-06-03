@@ -1,0 +1,199 @@
+/* --- Configuración General Retro --- */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0326; /* Fondo morado oscuro espacial */
+    color: #39ff14; /* Verde neón clásico de terminal */
+    font-family: 'Courier Prime', monospace;
+    padding-bottom: 50px;
+}
+
+/* --- Banner Estilo Retro-Futurista / Synthwave --- */
+.retro-banner {
+    background: linear-gradient(180deg, #ff007f 0%, #7000ff 100%);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 6px double #39ff14;
+    text-shadow: 3px 3px #000;
+    box-shadow: 0px 5px 15px rgba(255, 0, 127, 0.5);
+}
+
+.banner-content h1 {
+    font-family: 'VT323', monospace;
+    font-size: 3.5rem;
+    color: #fff;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.banner-content p {
+    font-size: 1.2rem;
+    color: #00ffff; /* Cian retro */
+    font-weight: bold;
+}
+
+/* --- Menú de Navegación Centrado --- */
+.retro-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #121212;
+    padding: 15px;
+    border-bottom: 4px solid #39ff14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.retro-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.retro-nav a {
+    font-family: 'VT323', monospace;
+    font-size: 1.6rem;
+    color: #39ff14;
+    text-decoration: none;
+    padding: 5px 15px;
+    border: 2px dashed transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Animación al pasar el mouse por el menú */
+.retro-nav a:hover {
+    color: #00ffff;
+    border-color: #00ffff;
+    background-color: #222;
+    text-shadow: 0 0 8px #00ffff;
+    transform: scale(1.1);
+}
+
+/* --- Contenedor y Secciones --- */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.retro-section {
+    background-color: #160c3d;
+    border: 4px solid #ff007f;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 8px 8px 0px #000;
+}
+
+.retro-section h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.5rem;
+    color: #00ffff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #000;
+    border-bottom: 2px solid #ff007f;
+    padding-bottom: 10px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Adaptabilidad para pantallas pequeñas */
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    .retro-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.text-box p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* --- Lugares para Imágenes con Efectos Retro --- */
+.image-placeholder {
+    border: 4px inset #39ff14;
+    background-color: #000;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: #ff007f;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.img-inner {
+    border: 1px dashed #ff007f;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- ANIMACIONES --- */
+
+/* Animación 1: Latido/Pulso Retro */
+.animate-pulse {
+    animation: retroPulse 2s infinite alternate;
+}
+
+@keyframes retroPulse {
+    0% {
+        box-shadow: 0 0 5px #39ff14;
+    }
+    100% {
+        box-shadow: 0 0 20px #39ff14, inset 0 0 10px #39ff14;
+    }
+}
+
+/* Animación 2: Flotación Suave */
+.animate-float {
+    animation: retroFloat 4s ease-in-out infinite;
+}
+
+@keyframes retroFloat {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* --- Footer --- */
+.retro-footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #666;
+}
+/* Esto hace que cualquier imagen que metas se ajuste al cuadro perfectamente */
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Hace que la imagen llene el espacio sin deformarse */
+    border: 2px dashed #ff007f; /* Le da un borde retro extra a tu foto */
+}

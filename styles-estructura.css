@@ -1,0 +1,237 @@
+/* --- CONFIGURACIÓN GENERAL RETRO --- */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #09021a; /* Fondo morado cibernético oscuro */
+    color: #39ff14; /* Letras verde terminal */
+    font-family: 'Courier Prime', monospace;
+}
+
+/* --- BANNER DE LA SUBPÁGINA --- */
+.retro-banner {
+    background: linear-gradient(180deg, #7000ff 0%, #00ffff 100%);
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff007f;
+    text-shadow: 2px 2px #000;
+}
+
+.banner-content h1 {
+    font-family: 'VT323' monospace;
+    font-size: 3.2rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.banner-content p {
+    font-family: 'Courier Prime', monospace !important;
+    font-size: 1rem !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    background-color: #17cc07 !important;
+    display: inline-block;
+    padding: 6px 14px !important;
+    margin-top: 12px !important;
+    letter-spacing: 0.5px !important;
+    text-shadow: none !important;
+}
+/* --- MENÚ DE NAVEGACIÓN --- */
+.retro-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+    padding: 15px;
+    border-bottom: 4px solid #39ff14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.retro-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.retro-nav a {
+    font-family: 'VT323', monospace;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+    padding: 4px 12px;
+    border: 2px solid transparent;
+}
+
+.retro-nav a:hover {
+    color: #39ff14;
+    border-color: #39ff14;
+    background-color: #111;
+}
+
+/* Resalta la página donde el usuario está parado actualmente */
+.retro-nav a.active {
+    color: #ff007f;
+    border-color: #ff007f;
+    background-color: #220022;
+}
+
+/* --- CONTENEDOR Y BLOQUES DE TEXTO --- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro-box {
+    background-color: #12092e;
+    border: 3px solid #39ff14;
+    padding: 25px;
+    box-shadow: 6px 6px 0px #000;
+    margin-bottom: 40px;
+}
+
+.intro-box h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.sub-title {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #ff007f;
+    margin-bottom: 20px;
+}
+
+/* --- DISEÑO DE TARJETA (CARDS GRID) --- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.component-card {
+    background-color: #000;
+    padding: 25px;
+    position: relative;
+    box-shadow: 6px 6px 0px #000;
+    border: 3px solid;
+}
+
+.card-num {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-family: 'VT323', monospace;
+    font-size: 1.8rem;
+    opacity: 0.5;
+}
+
+.component-card h3 {
+    font-family: 'VT323', monospace;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.component-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #fff;
+}
+
+/* Colores específicos de las tarjetas */
+.card-pink { border-color: #ff007f; color: #ff007f; }
+.card-cyan { border-color: #00ffff; color: #00ffff; }
+.card-green { border-color: #39ff14; color: #39ff14; }
+
+/* --- SECCIÓN VISUAL (TEXTO + IMAGEN) --- */
+.visual-section {
+    background-color: #12092e;
+    border: 3px solid #00ffff;
+    padding: 35px;
+    box-shadow: 6px 6px 0px #000;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.text-explanation h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #00ffff;
+    margin-bottom: 15px;
+}
+
+.text-explanation p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.text-explanation ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* --- DISEÑO DE CAJA DE IMAGEN --- */
+.image-box {
+    border: 4px inset #ff007f;
+    background-color: #000;
+    padding: 10px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Hace que tu imagen encaje perfectamente */
+    border: 1px dashed #39ff14;
+}
+
+.img-caption {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #ff007f;
+    margin-top: 8px;
+}
+
+/* --- ANIMACIÓN DE PULSO NEÓN --- */
+.animate-pulse {
+    animation: pulseGlow 2s infinite alternate;
+}
+
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 5px #ff007f; }
+    100% { box-shadow: 0 0 20px #ff007f; }
+}
+
+/* Footer */
+.retro-footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #555;
+}
+
+/* Adaptabilidad a móviles */
+@media (max-width: 768px) {
+    .content-grid { grid-template-columns: 1fr; }
+    .retro-nav ul { flex-direction: column; align-items: center; gap: 8px; }
+}

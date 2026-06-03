@@ -1,0 +1,249 @@
+/* --- CONFIGURACIÓN GENERAL RETRO --- */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #030a16; /* Fondo azul oscuro profundo tipo MS-DOS */
+    color: #00ffff; /* Letras Cian brillantes por defecto */
+    font-family: 'Courier Prime', monospace;
+}
+
+/* --- BANNER DE LA SUBPÁGINA --- */
+.retro-banner {
+    background: linear-gradient(180deg, #001f4d 0%, #7000ff 100%);
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid #00ffff;
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.2);
+}
+
+.banner-content h1 {
+    font-family: 'VT323', monospace;
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 3px 3px #000;
+}
+
+.banner-content p {
+    font-size: 1.1rem;
+    color: #000;
+    font-weight: bold;
+    background-color: #00ffff;
+    display: inline-block;
+    padding: 2px 12px;
+    margin-top: 5px;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+.retro-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+    padding: 15px;
+    border-bottom: 4px solid #00ffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.retro-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.retro-nav a {
+    font-family: 'VT323', monospace;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+    padding: 4px 12px;
+    border: 2px solid transparent;
+}
+
+.retro-nav a:hover {
+    color: #00ffff;
+    border-color: #00ffff;
+    background-color: #08162b;
+}
+
+.retro-nav a.active {
+    color: #fff;
+    border-color: #7000ff;
+    background-color: #3b0080;
+    text-shadow: 0 0 5px #7000ff;
+}
+
+/* --- CONTENEDOR Y BLOQUES --- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro-box {
+    background-color: #081226;
+    border: 3px solid #7000ff;
+    padding: 25px;
+    box-shadow: 6px 6px 0px #000;
+    margin-bottom: 40px;
+}
+
+.intro-box h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #a6d8ff;
+}
+
+.sub-title {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #000;
+}
+
+/* --- TARJETAS (CARDS GRID) --- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.component-card {
+    background-color: #000;
+    padding: 30px 25px 25px 25px;
+    position: relative;
+    box-shadow: 8px 8px 0px #000;
+    border: 3px solid;
+}
+
+.card-tag {
+    position: absolute;
+    top: -12px;
+    left: 15px;
+    background-color: #000;
+    padding: 0 8px;
+    font-family: 'VT323', monospace;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.component-card h3 {
+    font-family: 'VT323', monospace;
+    font-size: 1.9rem;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.component-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ccdfff;
+}
+
+.card-cyan { border-color: #00ffff; }
+.card-cyan .card-tag { color: #00ffff; }
+
+.card-purple { border-color: #7000ff; }
+.card-purple .card-tag { color: #7000ff; }
+
+/* --- SECCIÓN VISUAL (TEXTO + IMAGEN ALINEADA) --- */
+.visual-section {
+    background-color: #081226;
+    border: 3px solid #00ffff;
+    padding: 35px;
+    box-shadow: 6px 6px 0px #000;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.text-explanation h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.text-explanation p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #ccdfff;
+}
+
+.text-explanation ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: #ccdfff;
+}
+
+.text-explanation strong {
+    color: #00ffff;
+}
+
+/* --- CUADRO PARA TU IMAGEN --- */
+.image-box {
+    border: 4px inset #7000ff;
+    background-color: #000;
+    padding: 10px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 1px dashed #00ffff;
+}
+
+.img-caption {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #7000ff;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* --- ANIMACIÓN FLOTANTE RETRO --- */
+.animate-float {
+    animation: floatingEffect 3.5s ease-in-out infinite;
+}
+
+@keyframes floatingEffect {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Footer */
+.retro-footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #3d5375;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .content-grid { grid-template-columns: 1fr; }
+    .retro-nav ul { flex-direction: column; align-items: center; gap: 8px; }
+}

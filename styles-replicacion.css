@@ -1,0 +1,239 @@
+/* --- CONFIGURACIÓN GENERAL RETRO --- */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #110d02; /* Fondo ámbar/marrón ultra oscuro */
+    color: #ffff00; /* Letras Amarillo Neón */
+    font-family: 'Courier Prime', monospace;
+}
+
+/* --- BANNER DE LA SUBPÁGINA --- */
+.retro-banner {
+    background: linear-gradient(180deg, #4d3d00 0%, #ff8800 100%);
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ffff00;
+    box-shadow: 0 5px 15px rgba(255, 255, 0, 0.15);
+}
+
+.banner-content h1 {
+    font-family: 'VT323', monospace;
+    font-size: 2.8rem;
+    color: #fff;
+    text-shadow: 3px 3px #000;
+}
+
+.banner-content p {
+    font-size: 1.1rem;
+    color: #000;
+    font-weight: bold;
+    background-color: #ffff00;
+    display: inline-block;
+    padding: 2px 12px;
+    margin-top: 5px;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+.retro-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+    padding: 15px;
+    border-bottom: 4px solid #ffff00;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.retro-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.retro-nav a {
+    font-family: 'VT323', monospace;
+    font-size: 1.5rem;
+    color: #fff;
+    text-decoration: none;
+    padding: 4px 12px;
+    border: 2px solid transparent;
+}
+
+.retro-nav a:hover {
+    color: #ffff00;
+    border-color: #ffff00;
+    background-color: #221a02;
+}
+
+.retro-nav a.active {
+    color: #000;
+    border-color: #ffff00;
+    background-color: #ffff00;
+    font-weight: bold;
+}
+
+/* --- CONTENEDOR Y COMPONENTES --- */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro-box {
+    background-color: #221903;
+    border: 3px solid #ffaa00;
+    padding: 25px;
+    box-shadow: 6px 6px 0px #000;
+    margin-bottom: 45px;
+}
+
+.intro-box h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.intro-box p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ffeb99;
+}
+
+.sub-title {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+/* --- DISEÑO DE TARJETAS TIPO LÍNEA DE TIEMPO (TIMELINE) --- */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* Línea vertical estética que conecta las tarjetas */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: repeating-linear-gradient(0deg, #ffff00, #ffff00 10px, transparent 10px, transparent 20px);
+}
+
+.timeline-card {
+    background-color: #000;
+    border: 3px solid #ffff00;
+    padding: 25px 25px 25px 80px; /* Margen izquierdo amplio para no tapar la línea */
+    position: relative;
+    box-shadow: 6px 6px 0px #000;
+}
+
+.phase-badge {
+    position: absolute;
+    left: 10px;
+    top: 22px;
+    background-color: #ffaa00;
+    color: #000;
+    font-family: 'VT323', monospace;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border: 2px solid #000;
+}
+
+.timeline-card h3 {
+    font-family: 'VT323', monospace;
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.timeline-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #fffae6;
+}
+
+.timeline-card strong {
+    color: #ffaa00;
+}
+
+/* --- SECCIÓN VISUAL ANCHA --- */
+.visual-section {
+    background-color: #221903;
+    border: 3px solid #ffff00;
+    padding: 35px;
+    box-shadow: 6px 6px 0px #000;
+}
+
+.visual-section h2 {
+    font-family: 'VT323', monospace;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+/* --- CUADRO PARA TU IMAGEN ANCHA --- */
+.image-box {
+    border: 4px inset #ffaa00;
+    background-color: #000;
+    padding: 12px;
+}
+
+.image-box img {
+    width: 100%;
+    height: auto; /* Permite que esquemas más anchos o detallados escalen bien */
+    max-height: 400px;
+    object-fit: contain; /* Muestra el esquema completo sin recortar bordes */
+    background-color: #050505;
+    border: 1px dashed #ffff00;
+}
+
+.img-caption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #ffaa00;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* --- ANIMACIÓN RESPLANDOR PULSO --- */
+.animate-pulse {
+    animation: amberGlow 2.5s infinite alternate;
+}
+
+@keyframes amberGlow {
+    0% { box-shadow: 0 0 4px #ffaa00; }
+    100% { box-shadow: 0 0 15px #ffff00, inset 0 0 10px rgba(255,255,0,0.2); }
+}
+
+/* Footer */
+.retro-footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #57481a;
+}
+
+/* Ajustes Responsivos */
+@media (max-width: 768px) {
+    .timeline::before { left: 15px; }
+    .timeline-card { padding-left: 55px; }
+    .phase-badge { left: 5px; font-size: 1rem; }
+    .retro-nav ul { flex-direction: column; align-items: center; gap: 8px; }
+}
